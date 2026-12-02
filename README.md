@@ -5,7 +5,7 @@ AI-powered groundwater intelligence platform for India. This module powers the n
 chatbot: it lets farmers, NGOs, and policymakers ask questions about groundwater in their own
 language and get answers grounded in real government (CGWB + state) datasets.
 
-> This is my contribution to a team project. The full application (React frontend, FastAPI
+> This is my contribution to a team project. The full application (Frontend, FastAPI
 > backend, dashboards) lives in the team repo: **[AnaKhandelwal/HydrAI](https://github.com/AnaKhandelwal/HydrAI)**.
 > 🔗 Live demo: [hydra-ai-blond.vercel.app](https://hydra-ai-blond.vercel.app)
 
